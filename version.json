@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.6/Energopolka-1.6.apk",
-  "sha256": "263137285c7dbe98eaca1dee23b078f453f648878591fa0bfcc51e8479a58163",
-  "sizeBytes": 37979842,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.7/Energopolka-1.7.apk",
+  "sha256": "76817bee26a1764c12e7b734718d056f8f1147f18ad2d4924861a72f6abedf54",
+  "sizeBytes": 40203070,
   "changelog": [
-    "65 вкусов Monster с настоящими фото",
-    "Ultra, Juiced, Nitro, Rehab, Java, Reign, Mule, Reserve, Dragon Tea",
-    "Подбор по штрихкоду и по названию вкуса"
+    "Red Bull: 30 вкусов с настоящими фото",
+    "Adrenaline Rush: 24 вкуса",
+    "Защита от ложных совпадений по общему названию бренда"
   ]
 }
