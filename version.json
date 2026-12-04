@@ -1,0 +1,14 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "releasedAt": "2026-12-04",
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.1/Energopolka-1.1.apk",
+  "sha256": "08ffcb6a5ca495b1862d06c649e6d43a237612113c606f80c3054712eda731fb",
+  "sizeBytes": 28989327,
+  "changelog": [
+    "Сетка в портретном режиме: 3 колонки вместо 5",
+    "Реальные пропорции 3D-банки",
+    "Этикетка не обрезается при вращении",
+    "Полка: обновлено расстояние между рядами"
+  ]
+}
