@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Энергополка — коллекция энергетиков</title>
+<meta name="description" content="Личное Android-приложение: сканируешь штрихкод энергетика — банка появляется в коллекции на 3D-полке.">
+<style>
+  :root {
+    --bg: #0b0c0f;
+    --surface: #15171c;
+    --surface2: #1b1e24;
+    --accent: #c8ff3d;
+    --text: #edeff3;
+    --muted: #8a8f9a;
+    --line: #272b33;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 50% -10%, #1a2110 0%, var(--bg) 55%) no-repeat, var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header.hero { padding: 64px 0 40px; text-align: center; }
+  .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--muted);
+    font-size: 13px; letter-spacing: .04em; text-transform: uppercase;
+  }
+  h1 { font-size: clamp(38px, 7vw, 64px); line-height: 1.05; margin: 18px 0 10px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); font-size: clamp(16px, 2.2vw, 19px); max-width: 620px; margin: 0 auto; }
+  .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 28px 0 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px; border-radius: 14px; font-weight: 700; font-size: 15px;
+    border: 1px solid transparent; transition: transform .12s ease, background .12s ease;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .btn.primary { background: var(--accent); color: #12160a; }
+  .btn.primary:hover { background: #d6ff63; }
+  .btn.ghost { border-color: var(--line); color: var(--text); background: transparent; }
+  .btn.ghost:hover { background: var(--surface); }
+  .btn .meta { font-weight: 500; opacity: .7; font-size: 13px; }
+  .hash { color: var(--muted); font-size: 12px; margin-top: 6px; word-break: break-all; }
+  .hash code { color: #b9c0cc; }
+
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 22px; margin: 0 0 18px; letter-spacing: -0.01em; }
+
+  .screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .screens figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .screens img { display: block; width: 100%; height: auto; }
+  .screens figcaption { padding: 12px 16px; color: var(--muted); font-size: 13px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; counter-reset: step; }
+  .step { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .step::before {
+    counter-increment: step; content: counter(step);
+    display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 8px;
+    background: #232a12; color: var(--accent); font-weight: 800; font-size: 13px; margin-bottom: 10px;
+  }
+  .step p { margin: 0; color: var(--muted); font-size: 14px; }
+  .step strong { color: var(--text); }
+
+  .note { margin-top: 14px; color: var(--muted); font-size: 13px; }
+
+  .release { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; }
+  .release-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .release-head .ver { font-size: 26px; font-weight: 800; color: var(--accent); }
+  .release-head .date { color: var(--muted); font-size: 13px; }
+  ul.changes { margin: 12px 0 0; padding-left: 20px; color: #c6ccd6; }
+  ul.changes li { margin: 4px 0; }
+
+  table.versions { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 14px; }
+  table.versions th, table.versions td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  table.versions th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+  table.versions td a { color: var(--text); }
+  table.versions td a:hover { color: var(--accent); }
+
+  footer { padding: 40px 0 60px; color: var(--muted); font-size: 13px; text-align: center; border-top: 1px solid var(--line); }
+
+  @media (max-width: 720px) {
+    .screens { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="badge">Android · APK · личное приложение</div>
+    <h1>Энергополка</h1>
+    <p class="tagline">Сканируешь штрихкод энергетика — банка появляется в коллекции.
+      Смотри её на полке или в сетке, где каждая крутится вокруг своей оси.</p>
+
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Ra1pek/energopolka/releases/download/v1.1/Energopolka-1.1.apk">
+        Скачать 1.1 <span class="meta">APK · 27,6 МБ</span>
+      </a>
+      <a class="btn ghost" href="#install">Как установить</a>
+    </div>
+
+    <div class="hash">SHA-256: <code>08ffcb6a5ca495b1862d06c649e6d43a237612113c606f80c3054712eda731fb</code></div>
+  </header>
+
+  <section class="screens">
+    <figure>
+      <img src="img/grid.png" alt="Коллекция в режиме сетки">
+      <figcaption>Сетка: банки крутятся, сцену можно вращать пальцем</figcaption>
+    </figure>
+    <figure>
+      <img src="img/shelf.png" alt="Коллекция в режиме полки">
+      <figcaption>Полка: все энергетики стоят рядами</figcaption>
+    </figure>
+  </section>
+
+  <section id="install">
+    <h2>Как установить</h2>
+    <div class="steps">
+      <div class="step">
+        <p><strong>Скачай APK</strong> по кнопке выше — прямо с телефона.</p>
+      </div>
+      <div class="step">
+        <p><strong>Разреши установку</strong> из этого источника, когда Android спросит.</p>
+      </div>
+      <div class="step">
+        <p><strong>Открой приложение</strong> и дай доступ к камере — она нужна для штрихкодов.</p>
+      </div>
+    </div>
+    <p class="note">Приложение подписано и ставится поверх предыдущей версии — коллекция сохраняется.
+      Play Protect может предупредить, что APK не из Google Play: это нормально, жми «Всё равно установить».</p>
+  </section>
+
+  <section id="releases">
+    <h2>Последняя версия</h2>
+    <div class="release">
+      <div class="release-head">
+        <span class="ver">1.1</span>
+        <span class="date">4 декабря 2026</span>
+      </div>
+      <ul class="changes">
+        <li>Сетка в портретном режиме — 3 колонки вместо 5, банки крупнее</li>
+        <li>Пропорции 3D-банки приведены к реальным (высота ≈ 2,5 диаметра)</li>
+        <li>Этикетка больше не обрезается по краям при вращении</li>
+        <li>Полка: расстояние между рядами под новую высоту банок</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:34px">История версий</h2>
+    <table class="versions">
+      <thead>
+        <tr><th>Версия</th><th>Дата</th><th>Размер</th><th>Файл</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1.1</td><td>4 дек 2026</td><td>27,6 МБ</td>
+          <td><a href="https://github.com/Ra1pek/energopolka/releases/download/v1.1/Energopolka-1.1.apk">Energopolka-1.1.apk</a></td>
+        </tr>
+        <tr>
+          <td>1.0</td><td>4 дек 2026</td><td>27,7 МБ</td>
+          <td><a href="https://github.com/Ra1pek/energopolka/releases/download/v1.0/Energopolka-1.0.apk">Energopolka-1.0.apk</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    Личное приложение для своей коллекции. Данные о товарах — Open Food Facts.
+    Штрихкоды распознаются офлайн, коллекция хранится на телефоне.
+  </footer>
+</div>
+
+</body>
+</html>
