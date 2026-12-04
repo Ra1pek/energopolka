@@ -1,13 +1,14 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.8/Energopolka-1.8.apk",
-  "sha256": "a741f343bc45d7aea6d1df484e5dc577d5dd6c3d80de37cc6d09aab408502d8e",
-  "sizeBytes": 40220758,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.9/Energopolka-1.9.apk",
+  "sha256": "d079ffdf6003cb318f2f640de9b897432af27cc8a454bbc08ad15f1bb041bc52",
+  "sizeBytes": 40221274,
   "changelog": [
-    "Сетка переделана в карточки: банка в квадрате, характеристики рядом",
-    "Тыл фото-банки теперь зеркальная копия, а не одноцветное пятно",
-    "Прокручиваемый список с тапом по карточке"
+    "Сканер банки: до 5 фото по кругу, сшивка в развёртку 360°",
+    "Тыл банки теперь настоящий, а не зеркальный",
+    "Выравнивание яркости между кадрами",
+    "Подсказка «5 снимков по кругу» в карточке банки"
   ]
 }
