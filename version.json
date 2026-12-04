@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.5/Energopolka-1.5.apk",
-  "sha256": "3f89d4a2d4d250621015bf128b1f5909bfb6211dfa6ceef1852b4e93f7156e49",
-  "sizeBytes": 34881499,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.6/Energopolka-1.6.apk",
+  "sha256": "263137285c7dbe98eaca1dee23b078f453f648878591fa0bfcc51e8479a58163",
+  "sizeBytes": 37979842,
   "changelog": [
-    "Добавлены чистые официальные фото: Ultra Paradise, Ultra Violet, Ultra Watermelon, Mango Loco, Pipeline Punch, Khaos, Assault, Nitro",
-    "Каталог почищен от дублей с плохими снимками"
+    "65 вкусов Monster с настоящими фото",
+    "Ultra, Juiced, Nitro, Rehab, Java, Reign, Mule, Reserve, Dragon Tea",
+    "Подбор по штрихкоду и по названию вкуса"
   ]
 }
