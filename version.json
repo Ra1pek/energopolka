@@ -1,14 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.9/Energopolka-1.9.apk",
-  "sha256": "d079ffdf6003cb318f2f640de9b897432af27cc8a454bbc08ad15f1bb041bc52",
-  "sizeBytes": 40221274,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.10/Energopolka-1.10.apk",
+  "sha256": "d934360ce96074370b25e7703fc8ceb52e3dcb55e78e56e5140a7644b5b88605",
+  "sizeBytes": 40222794,
   "changelog": [
-    "Сканер банки: до 5 фото по кругу, сшивка в развёртку 360°",
-    "Тыл банки теперь настоящий, а не зеркальный",
-    "Выравнивание яркости между кадрами",
-    "Подсказка «5 снимков по кругу» в карточке банки"
+    "Сканер банки прямо в окне добавления: 5 фото по кругу для банок, которых нет в базе",
+    "Сшитая модель сохраняется вместе с записью и переживает обновления",
+    "Кнопка «Фото банки» в карточке осталась для замены модели"
   ]
 }
