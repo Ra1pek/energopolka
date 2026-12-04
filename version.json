@@ -1,14 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.4/Energopolka-1.4.apk",
-  "sha256": "426771aa170a5e9238f4463a37d70f3c43c3adb7323e4e129f0ecc9c1b5f1ba4",
-  "sizeBytes": 34476212,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.5/Energopolka-1.5.apk",
+  "sha256": "3f89d4a2d4d250621015bf128b1f5909bfb6211dfa6ceef1852b4e93f7156e49",
+  "sizeBytes": 34881499,
   "changelog": [
-    "Поворот банки теперь следует за пальцем",
-    "Встроены фото Monster: 276 снимков, 23 вкуса с чистым фото",
-    "Фото подбирается по штрихкоду и по названию вкуса",
-    "Остальным банкам — цвета с реального фото"
+    "Добавлены чистые официальные фото: Ultra Paradise, Ultra Violet, Ultra Watermelon, Mango Loco, Pipeline Punch, Khaos, Assault, Nitro",
+    "Каталог почищен от дублей с плохими снимками"
   ]
 }
