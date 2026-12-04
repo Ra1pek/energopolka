@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "releasedAt": "2026-12-04",
-  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.7/Energopolka-1.7.apk",
-  "sha256": "76817bee26a1764c12e7b734718d056f8f1147f18ad2d4924861a72f6abedf54",
-  "sizeBytes": 40203070,
+  "apkUrl": "https://github.com/Ra1pek/energopolka/releases/download/v1.8/Energopolka-1.8.apk",
+  "sha256": "a741f343bc45d7aea6d1df484e5dc577d5dd6c3d80de37cc6d09aab408502d8e",
+  "sizeBytes": 40220758,
   "changelog": [
-    "Red Bull: 30 вкусов с настоящими фото",
-    "Adrenaline Rush: 24 вкуса",
-    "Защита от ложных совпадений по общему названию бренда"
+    "Сетка переделана в карточки: банка в квадрате, характеристики рядом",
+    "Тыл фото-банки теперь зеркальная копия, а не одноцветное пятно",
+    "Прокручиваемый список с тапом по карточке"
   ]
 }
